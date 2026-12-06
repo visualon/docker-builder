@@ -37,7 +37,7 @@ RUN install-tool docker-compose v5.8.1
 RUN install-tool terraform v1.17.3
 
 # renovate: datasource=github-releases packageName=opentofu/opentofu
-RUN install-tool tofu 1.13.10
+RUN install-tool tofu 1.13.11
 
 # renovate: datasource=github-releases packageName=fluxcd/flux2
 RUN install-tool flux v2.10.1
