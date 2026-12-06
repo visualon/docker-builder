@@ -25,7 +25,7 @@ RUN install-tool dotnet 8.0.428
 RUN install-tool dotnet 10.0.404
 
 # renovate: datasource=node
-RUN install-tool node 24.22.3
+RUN install-tool node 24.23.0
 
 # renovate: datasource=npm
 RUN install-tool pnpm 11.29.0
