@@ -22,7 +22,7 @@ RUN install-tool powershell v7.7.0
 RUN install-tool dotnet 8.0.428
 
 # renovate: datasource=dotnet packageName=dotnet-sdk
-RUN install-tool dotnet 10.0.404
+RUN install-tool dotnet 10.0.405
 
 # renovate: datasource=node
 RUN install-tool node 24.23.0
