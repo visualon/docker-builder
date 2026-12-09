@@ -19,7 +19,7 @@ RUN git config --system safe.directory "*"
 RUN install-tool powershell v7.7.0
 
 # renovate: datasource=node
-RUN install-tool node 24.23.0
+RUN install-tool node 24.24.0
 
 # renovate: datasource=npm
 RUN install-npm pnpm 11.29.0
