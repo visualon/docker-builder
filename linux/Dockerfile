@@ -1,6 +1,6 @@
 FROM ghcr.io/alerque/git-warp-time:v1.0.0@sha256:4e533607444a5d6cf7a313d255309728b166a34a17d570391fc68c82acc6fd1c AS git-warp-time
 
-FROM ghcr.io/visualon/buildpack:11.2.138@sha256:220089b646799fe44afc82b86bf700d27161f8de44945c27f6db6816555a88f2
+FROM ghcr.io/visualon/buildpack:11.2.139@sha256:d32c739da520234da602b181e66673c9a640c299c8a3125acd494ca765798dd2
 
 LABEL \
   org.opencontainers.image.source="https://github.com/visualon/docker-builder" \
