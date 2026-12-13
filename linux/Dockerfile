@@ -40,7 +40,7 @@ RUN install-tool terraform v1.17.3
 RUN install-tool tofu 1.13.11
 
 # renovate: datasource=github-releases packageName=fluxcd/flux2
-RUN install-tool flux v2.10.1
+RUN install-tool flux v2.10.2
 
 # renovate: datasource=github-releases packageName=kubernetes/kubernetes
 RUN install-tool kubectl v1.37.4
