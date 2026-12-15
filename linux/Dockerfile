@@ -28,7 +28,7 @@ RUN install-tool dotnet 10.0.405
 RUN install-tool node 24.24.0
 
 # renovate: datasource=npm
-RUN install-tool pnpm 11.29.0
+RUN install-tool pnpm 11.29.1
 
 # renovate: datasource=github-releases packageName=docker/compose
 RUN install-tool docker-compose v5.8.1
