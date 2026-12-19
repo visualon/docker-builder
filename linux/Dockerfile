@@ -43,7 +43,7 @@ RUN install-tool tofu 1.13.11
 RUN install-tool flux v2.10.2
 
 # renovate: datasource=github-releases packageName=kubernetes/kubernetes
-RUN install-tool kubectl v1.37.4
+RUN install-tool kubectl v1.38.0
 
 # renovate: datasource=github-releases packageName=docker/buildx
 RUN install-tool buildx v0.39.1
