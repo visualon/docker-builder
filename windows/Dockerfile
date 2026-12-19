@@ -1,7 +1,7 @@
 # escape=`
 
 # Use the latest buildpack.
-FROM ghcr.io/visualon/buildpack:11.2.142@sha256:dc42dc9fff2fc80cb7215e92ba2efa1ef5a9e5a6546fab9abbffd244ff1ed87f
+FROM ghcr.io/visualon/buildpack:11.2.143@sha256:473029ecf906c25685033f2256081a22d21d4c6e8c8fa60a0803cef19ed023d8
 
 LABEL `
   org.opencontainers.image.source="https://github.com/visualon/docker-builder" `
