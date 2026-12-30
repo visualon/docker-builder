@@ -1,4 +1,4 @@
-FROM ghcr.io/alerque/git-warp-time:v1.0.0@sha256:4e533607444a5d6cf7a313d255309728b166a34a17d570391fc68c82acc6fd1c AS git-warp-time
+FROM ghcr.io/alerque/git-warp-time:v1.1.0@sha256:e0e41ef50b8bf3ed601a3cc80375093f4cf68671674e649dd9d842e769a0b204 AS git-warp-time
 
 FROM ghcr.io/visualon/buildpack:11.2.144@sha256:b7d614256f312031d99bd8b1936a751d0691abcd979a920064508e46c8a41a82
 
